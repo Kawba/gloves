@@ -1,0 +1,11 @@
+{
+  "name": "gloves",
+  "owner": { "name": "Kawba" },
+  "plugins": [
+    {
+      "name": "gloves",
+      "source": "./",
+      "description": "A skill that stops AI agents overengineering: before building, look for the pair of gloves."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "gloves",
+  "description": "A skill that stops AI agents overengineering: before building, look for the pair of gloves.",
+  "version": "1.0.0",
+  "author": { "name": "Kawba" },
+  "homepage": "https://github.com/Kawba/gloves",
+  "repository": "https://github.com/Kawba/gloves",
+  "license": "MIT",
+  "keywords": ["simplicity", "overengineering", "design", "yagni"]
+}
